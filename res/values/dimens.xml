@@ -608,4 +608,9 @@
     <dimen name="setup_design_card_view_intrinsic_width">0dp</dimen>
     <dimen name="setup_design_card_view_intrinsic_height">0dp</dimen>
     <dimen name="setup_design_items_group_corner_radius">20dp</dimen>
+
+    <!-- Material 3 Expressive WiFi Sharing QR code fragment -->
+    <dimen name="wifi_sharing_fragment_qrcode_margin_size">16dp</dimen>
+    <dimen name="wifi_sharing_qrcode_fragment_size">192dp</dimen>
+    <dimen name="wifi_sharing_qrcode_fragment_margin_size">16dp</dimen>
 </resources>
