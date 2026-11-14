@@ -431,7 +431,7 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
         }
 
         if (view instanceof GlifPreferenceLayout layout) {
-            final Drawable icon = getContext().getDrawable(R.drawable.ic_network_setup);
+            final Drawable icon = getContext().getDrawable(R.drawable.ic_settings_wireless);
             final String title = getContext().getString(R.string.provider_internet_settings);
             if (PartnerConfigHelper.isGlifExpressiveEnabled(getContext())) {
                 layout.setHeaderText(title);
